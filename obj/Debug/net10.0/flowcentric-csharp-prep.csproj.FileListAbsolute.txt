@@ -1,0 +1,14 @@
+C:\Users\ethan\flowcentric-csharp-prep\bin\Debug\net10.0\flowcentric-csharp-prep.exe
+C:\Users\ethan\flowcentric-csharp-prep\bin\Debug\net10.0\flowcentric-csharp-prep.deps.json
+C:\Users\ethan\flowcentric-csharp-prep\bin\Debug\net10.0\flowcentric-csharp-prep.runtimeconfig.json
+C:\Users\ethan\flowcentric-csharp-prep\bin\Debug\net10.0\flowcentric-csharp-prep.dll
+C:\Users\ethan\flowcentric-csharp-prep\bin\Debug\net10.0\flowcentric-csharp-prep.pdb
+C:\Users\ethan\flowcentric-csharp-prep\obj\Debug\net10.0\flowcentric-csharp-prep.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ethan\flowcentric-csharp-prep\obj\Debug\net10.0\flowcentric-csharp-prep.AssemblyInfoInputs.cache
+C:\Users\ethan\flowcentric-csharp-prep\obj\Debug\net10.0\flowcentric-csharp-prep.AssemblyInfo.cs
+C:\Users\ethan\flowcentric-csharp-prep\obj\Debug\net10.0\flowcentric-csharp-prep.csproj.CoreCompileInputs.cache
+C:\Users\ethan\flowcentric-csharp-prep\obj\Debug\net10.0\flowcentric-csharp-prep.dll
+C:\Users\ethan\flowcentric-csharp-prep\obj\Debug\net10.0\refint\flowcentric-csharp-prep.dll
+C:\Users\ethan\flowcentric-csharp-prep\obj\Debug\net10.0\flowcentric-csharp-prep.pdb
+C:\Users\ethan\flowcentric-csharp-prep\obj\Debug\net10.0\flowcentric-csharp-prep.genruntimeconfig.cache
+C:\Users\ethan\flowcentric-csharp-prep\obj\Debug\net10.0\ref\flowcentric-csharp-prep.dll
